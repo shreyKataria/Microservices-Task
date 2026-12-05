@@ -157,7 +157,7 @@ Stop the conflicting process or change the port mapping.
 Check logs:
 
 ```bash
-docker compose logs <service-name>
+docker compose logs 
 ```
 
 ### Dependency Installation Issues
